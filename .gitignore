@@ -1,0 +1,5 @@
+build/
+dist/
+_bundle/
+_test/
+__pycache__/
